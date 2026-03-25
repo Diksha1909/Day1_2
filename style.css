@@ -1,0 +1,380 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1f1f3a;
+    color: white;
+}
+
+header {
+    background: rgba(26, 26, 46, 0.95);
+    padding: 20px 50px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.logo span {
+    color: #e94560;
+}
+
+.logo:hover,
+.logo:active {
+    transform: scale(1.05);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a:active {
+    color: #e94560;
+}
+
+.home {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 20px 40px;
+    text-align: center;
+    background: linear-gradient(135deg, #0f0f1a 0%, #16213e 100%);
+}
+
+.home-content {
+    max-width: 800px;
+}
+
+.home-content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #ffffff 0%, #e94560 100%);
+    background-clip: text;  
+    -webkit-text-fill-color: transparent;
+}
+
+.home-content p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 35px;
+    border-radius: 50px;
+    background: #e94560;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border: 2px solid #e94560;
+    transition: 0.3s;
+}
+
+.btn:hover,
+.btn:active {
+    background: transparent;
+    color: #e94560;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(233, 69, 96, 0.3);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    margin-left: 15px;
+}
+
+.btn-outline:hover,
+.btn-outline:active {
+    background: white;
+    color: #1f1f3a;
+}
+
+.services-section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.services-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: #16213e;
+    border-radius: 15px;
+    width: 320px;
+    padding: 30px 20px;
+    transition: 0.3s;
+}
+
+.service-card:hover,
+.service-card:active {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+    border-top: 6px solid #e94560;
+}
+
+.service-icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.page-section {
+    background-color: #16213e;
+    height: auto;
+    width: 700px;
+    margin: auto;
+    margin-top: 120px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.page-section:hover,
+.page-section:active {
+    transform: translateY(-10px);
+    box-shadow: 0 5px 15px #e94560;
+    border-radius: 40px;
+}
+
+.project-list {
+    list-style-type: none;
+}
+
+.section-title {
+    margin-top: 40px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #141427;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+p {
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+
+img:hover,
+img:active {
+    transform: scale(1.05);
+}
+
+table {
+    width: 100%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #e94560;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+tr:hover,
+tr:active {
+    background-color: rgba(247, 167, 181, 0.1);
+}
+
+
+.container p {
+    text-align: center;
+    margin-top: -30px;
+}
+
+.container h3 {
+    margin-bottom: 10px;
+}
+
+.container h3:hover,
+.container h3:active {
+    text-shadow: 2px 2px 4px #e94560;
+}
+
+.container ul {
+    margin-left: 50px;
+    margin-bottom: 10px;
+}
+
+
+form {
+    max-width: 450px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+form input[type="submit"] {
+    background: #00ffff;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+form input[type="submit"]:hover,
+form input[type="submit"]:active {
+    background: #00cccc;
+    transform: scale(1.05);
+}
+
+@media (max-width: 1024px) {
+    .home-content h1 {
+        font-size: 2.4rem;
+    }
+
+    .btn {
+        padding: 10px 30px;
+    }
+
+    .services-section {
+        padding: 80px 20px;
+    }
+
+    .page-section {
+        width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .home-content h1 {
+        font-size: 2rem;
+    }
+
+    .btn {
+        padding: 10px 25px;
+    }
+
+    .services-section {
+        padding: 70px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-content h1 {
+        font-size: 1.6rem;
+    }
+
+    .btn {
+        padding: 8px 20px;
+        font-size: 0.9rem;
+    }
+
+    .services-section h2 {
+        font-size: 2rem;
+        margin-bottom: 40px;
+    }
+
+    .service-card {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .page-section {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+}
